@@ -16,3 +16,5 @@ fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
 const OUTPUT_FORMAT_17: usize = 586;
 #[allow(dead_code)]
 const IDLE_TTL_SEC_18: usize = 87;
+#[allow(dead_code)]
+const CACHE_CAPACITY_19: usize = 301;
